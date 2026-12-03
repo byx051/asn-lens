@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asn-lens"
+version = "1.0.0"
+description = "who owns an ip or domain: asn, prefix, network, abuse contact and reverse dns in one command"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "byx" }]
+requires-python = ">=3.9"
+keywords = ["asn", "rdap", "whois", "ip", "bgp", "network", "osint", "security"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Security",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+asn-lens = "asn_lens.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/byx051/asn-lens"
+Source = "https://github.com/byx051/asn-lens"
+Issues = "https://github.com/byx051/asn-lens/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
