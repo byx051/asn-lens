@@ -1,8 +1,8 @@
 # asn-lens
 
 <p>
-  <a href="https://pypi.org/project/asn-lens/"><img src="https://img.shields.io/pypi/v/asn-lens?style=flat-square&labelColor=000&color=222&label=pypi" alt="pypi"></a>
-  <a href="https://pypi.org/project/asn-lens/"><img src="https://img.shields.io/pypi/pyversions/asn-lens?style=flat-square&labelColor=000&color=222" alt="python"></a>
+  <a href="https://pypi.org/project/asn-lens-cli/"><img src="https://img.shields.io/pypi/v/asn-lens-cli?style=flat-square&labelColor=000&color=222&label=pypi" alt="pypi"></a>
+  <a href="https://pypi.org/project/asn-lens-cli/"><img src="https://img.shields.io/pypi/pyversions/asn-lens-cli?style=flat-square&labelColor=000&color=222" alt="python"></a>
   <a href="https://github.com/byx051/asn-lens/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/byx051/asn-lens/ci.yml?style=flat-square&labelColor=000&label=tests" alt="tests"></a>
   <img src="https://img.shields.io/badge/dependencies-0-222?style=flat-square&labelColor=000" alt="zero dependencies">
   <img src="https://img.shields.io/github/license/byx051/asn-lens?style=flat-square&labelColor=000&color=222" alt="license">
@@ -11,7 +11,7 @@
 who actually owns an ip or a domain. asn-lens pulls the asn, bgp prefix, network block, organisation, abuse contact and reverse dns together in one command, and tells you if it looks like a cdn, a hosting provider or a home connection.
 
 ```bash
-pip install asn-lens
+pip install asn-lens-cli
 ```
 
 ## use

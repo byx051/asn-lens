@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "asn-lens"
+name = "asn-lens-cli"
 version = "1.0.0"
 description = "who owns an ip or domain: asn, prefix, network, abuse contact and reverse dns in one command"
 readme = "README.md"
